@@ -15,7 +15,7 @@
    "Einführung in die Mechatronik"
   ],
   "total": 126,
-  "periods": 242,
+  "periods": 241,
   "days": 48
  },
  "weeks": [
@@ -95,7 +95,7 @@
  "days": {
   "2026-11-25": [
    {
-    "s": "08:00",
+    "s": "08:45",
     "e": "09:30",
     "t": "Deutsch I",
     "r": "H 7_BSA",
