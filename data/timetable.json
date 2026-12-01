@@ -14,8 +14,8 @@
    "Technik wissenschaftlichen Arbeitens",
    "Einführung in die Mechatronik"
   ],
-  "total": 124,
-  "periods": 238,
+  "total": 123,
+  "periods": 236,
   "days": 47
  },
  "weeks": [
@@ -94,13 +94,6 @@
  ],
  "days": {
   "2026-11-26": [
-   {
-    "s": "09:45",
-    "e": "11:15",
-    "t": "Mathematik II",
-    "r": "H 7_BSA",
-    "p": "Herrn Karwatt"
-   },
    {
     "s": "11:30",
     "e": "13:00",
