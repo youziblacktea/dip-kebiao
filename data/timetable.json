@@ -4,7 +4,7 @@
   "generated": "2026-11-05",
   "source": "DIPLOMA Online Campus iCal 导出（课表最后更新 2026-11-05）",
   "range": [
-   "2026-12-03",
+   "2026-12-04",
    "2027-02-12"
   ],
   "subjects": [
@@ -14,9 +14,9 @@
    "Einführung in die Mechatronik",
    "Technik wissenschaftlichen Arbeitens"
   ],
-  "total": 111,
-  "periods": 213,
-  "days": 42
+  "total": 109,
+  "periods": 209,
+  "days": 41
  },
  "weeks": [
   {
@@ -87,22 +87,6 @@
   }
  ],
  "days": {
-  "2026-12-03": [
-   {
-    "s": "09:45",
-    "e": "11:15",
-    "t": "Mathematik II",
-    "r": "H 7_BSA",
-    "p": "Herrn Karwatt"
-   },
-   {
-    "s": "11:30",
-    "e": "13:00",
-    "t": "Mathematik II",
-    "r": "H 7_BSA",
-    "p": "Herrn Karwatt"
-   }
-  ],
   "2026-12-04": [
    {
     "s": "08:00",
