@@ -15,7 +15,7 @@
    "Mathematik II"
   ],
   "total": 104,
-  "periods": 200,
+  "periods": 199,
   "days": 39
  },
  "weeks": [
@@ -83,7 +83,7 @@
  "days": {
   "2026-12-07": [
    {
-    "s": "08:00",
+    "s": "08:45",
     "e": "09:30",
     "t": "Deutsch I",
     "r": "H 7_BSA",
