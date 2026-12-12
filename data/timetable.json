@@ -4,19 +4,19 @@
   "generated": "2026-11-05",
   "source": "DIPLOMA Online Campus iCal 导出（课表最后更新 2026-11-05）",
   "range": [
-   "2026-12-07",
+   "2026-12-08",
    "2027-02-12"
   ],
   "subjects": [
    "Deutsch II",
    "Deutsch I",
-   "Einführung in die Mechatronik",
    "Technik wissenschaftlichen Arbeitens",
-   "Mathematik II"
+   "Mathematik II",
+   "Einführung in die Mechatronik"
   ],
-  "total": 104,
-  "periods": 199,
-  "days": 39
+  "total": 102,
+  "periods": 196,
+  "days": 38
  },
  "weeks": [
   {
@@ -81,22 +81,6 @@
   }
  ],
  "days": {
-  "2026-12-07": [
-   {
-    "s": "08:45",
-    "e": "09:30",
-    "t": "Deutsch I",
-    "r": "H 7_BSA",
-    "p": "Frau Schwandt"
-   },
-   {
-    "s": "09:45",
-    "e": "11:15",
-    "t": "Einführung in die Mechatronik",
-    "r": "H 2_BSA",
-    "p": "Herrn Professor Dr. Namokel"
-   }
-  ],
   "2026-12-08": [
    {
     "s": "08:00",
