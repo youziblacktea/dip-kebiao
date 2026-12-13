@@ -4,7 +4,7 @@
   "generated": "2026-11-05",
   "source": "DIPLOMA Online Campus iCal 导出（课表最后更新 2026-11-05）",
   "range": [
-   "2026-12-08",
+   "2026-12-09",
    "2027-02-12"
   ],
   "subjects": [
@@ -14,9 +14,9 @@
    "Mathematik II",
    "Einführung in die Mechatronik"
   ],
-  "total": 102,
-  "periods": 196,
-  "days": 38
+  "total": 99,
+  "periods": 190,
+  "days": 37
  },
  "weeks": [
   {
@@ -81,29 +81,6 @@
   }
  ],
  "days": {
-  "2026-12-08": [
-   {
-    "s": "08:00",
-    "e": "09:30",
-    "t": "Deutsch II",
-    "r": "H 3_BSA",
-    "p": "Frau Reichert"
-   },
-   {
-    "s": "09:45",
-    "e": "11:15",
-    "t": "Deutsch II",
-    "r": "H 3_BSA",
-    "p": "Frau Reichert"
-   },
-   {
-    "s": "11:30",
-    "e": "13:00",
-    "t": "Deutsch II",
-    "r": "H 3_BSA",
-    "p": "Frau Reichert"
-   }
-  ],
   "2026-12-09": [
    {
     "s": "08:00",
