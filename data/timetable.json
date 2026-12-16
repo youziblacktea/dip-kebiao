@@ -14,8 +14,8 @@
    "Einführung in die Mechatronik",
    "Mathematik II"
   ],
-  "total": 93,
-  "periods": 178,
+  "total": 92,
+  "periods": 176,
   "days": 35
  },
  "weeks": [
@@ -82,13 +82,6 @@
  ],
  "days": {
   "2026-12-11": [
-   {
-    "s": "08:00",
-    "e": "09:30",
-    "t": "Deutsch II",
-    "r": "H 7_BSA",
-    "p": "Frau Reichert"
-   },
    {
     "s": "09:45",
     "e": "11:15",
