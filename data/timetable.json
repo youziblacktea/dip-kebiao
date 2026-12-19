@@ -4,20 +4,20 @@
   "generated": "2026-12-16",
   "source": "DIPLOMA Online Campus iCal 导出（课表最后更新 2026-12-16）",
   "range": [
-   "2026-12-14",
+   "2026-12-15",
    "2027-02-12"
   ],
   "subjects": [
    "Deutsch II",
    "Deutsch I",
-   "Einführung in die Mechatronik",
    "Technik wissenschaftlichen Arbeitens",
    "Mathematik II",
+   "Einführung in die Mechatronik",
    "Gute Arbeit! Gestalten mit KI: Spielräume, Verantwortung und die eigene gestalterische Handschrift"
   ],
-  "total": 90,
-  "periods": 171,
-  "days": 34
+  "total": 88,
+  "periods": 168,
+  "days": 33
  },
  "weeks": [
   {
@@ -76,22 +76,6 @@
   }
  ],
  "days": {
-  "2026-12-14": [
-   {
-    "s": "08:45",
-    "e": "09:30",
-    "t": "Deutsch I",
-    "r": "H 7_BSA",
-    "p": "Frau Schwandt"
-   },
-   {
-    "s": "09:45",
-    "e": "11:15",
-    "t": "Einführung in die Mechatronik",
-    "r": "H 2_BSA",
-    "p": "Herrn Professor Dr. Namokel"
-   }
-  ],
   "2026-12-15": [
    {
     "s": "08:00",
