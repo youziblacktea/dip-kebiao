@@ -4,7 +4,7 @@
   "generated": "2026-12-16",
   "source": "DIPLOMA Online Campus iCal 导出（课表最后更新 2026-12-16）",
   "range": [
-   "2026-12-16",
+   "2026-12-17",
    "2027-02-12"
   ],
   "subjects": [
@@ -15,9 +15,9 @@
    "Einführung in die Mechatronik",
    "Gute Arbeit! Gestalten mit KI: Spielräume, Verantwortung und die eigene gestalterische Handschrift"
   ],
-  "total": 85,
-  "periods": 161,
-  "days": 32
+  "total": 83,
+  "periods": 158,
+  "days": 31
  },
  "weeks": [
   {
@@ -76,22 +76,6 @@
   }
  ],
  "days": {
-  "2026-12-16": [
-   {
-    "s": "08:45",
-    "e": "09:30",
-    "t": "Deutsch I",
-    "r": "H 7_BSA",
-    "p": "Frau Schwandt"
-   },
-   {
-    "s": "09:45",
-    "e": "11:15",
-    "t": "Deutsch I",
-    "r": "H 7_BSA",
-    "p": "Frau Schwandt"
-   }
-  ],
   "2026-12-17": [
    {
     "s": "09:45",
