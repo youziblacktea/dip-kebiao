@@ -4,20 +4,20 @@
   "generated": "2026-12-16",
   "source": "DIPLOMA Online Campus iCal 导出（课表最后更新 2026-12-16）",
   "range": [
-   "2026-12-17",
+   "2026-12-18",
    "2027-02-12"
   ],
   "subjects": [
    "Deutsch II",
    "Deutsch I",
    "Technik wissenschaftlichen Arbeitens",
-   "Mathematik II",
    "Einführung in die Mechatronik",
+   "Mathematik II",
    "Gute Arbeit! Gestalten mit KI: Spielräume, Verantwortung und die eigene gestalterische Handschrift"
   ],
-  "total": 83,
-  "periods": 158,
-  "days": 31
+  "total": 81,
+  "periods": 154,
+  "days": 30
  },
  "weeks": [
   {
@@ -76,22 +76,6 @@
   }
  ],
  "days": {
-  "2026-12-17": [
-   {
-    "s": "09:45",
-    "e": "11:15",
-    "t": "Mathematik II",
-    "r": "H 7_BSA",
-    "p": "Herrn Karwatt"
-   },
-   {
-    "s": "11:30",
-    "e": "13:00",
-    "t": "Mathematik II",
-    "r": "H 7_BSA",
-    "p": "Herrn Karwatt"
-   }
-  ],
   "2026-12-18": [
    {
     "s": "08:00",
