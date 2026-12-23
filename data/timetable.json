@@ -4,101 +4,72 @@
   "generated": "2026-12-16",
   "source": "DIPLOMA Online Campus iCal 导出（课表最后更新 2026-12-16）",
   "range": [
-   "2026-12-18",
+   "2026-12-21",
    "2027-02-12"
   ],
   "subjects": [
    "Deutsch II",
    "Deutsch I",
-   "Technik wissenschaftlichen Arbeitens",
    "Einführung in die Mechatronik",
+   "Technik wissenschaftlichen Arbeitens",
    "Mathematik II",
    "Gute Arbeit! Gestalten mit KI: Spielräume, Verantwortung und die eigene gestalterische Handschrift"
   ],
-  "total": 80,
-  "periods": 152,
-  "days": 30
+  "total": 77,
+  "periods": 147,
+  "days": 29
  },
  "weeks": [
   {
    "n": 1,
-   "kw": 51,
-   "year": 2026,
-   "mon": "2026-12-14"
-  },
-  {
-   "n": 2,
    "kw": 52,
    "year": 2026,
    "mon": "2026-12-21"
   },
   {
-   "n": 3,
+   "n": 2,
    "kw": 53,
    "year": 2026,
    "mon": "2026-12-28"
   },
   {
-   "n": 4,
+   "n": 3,
    "kw": 1,
    "year": 2027,
    "mon": "2027-01-04"
   },
   {
-   "n": 5,
+   "n": 4,
    "kw": 2,
    "year": 2027,
    "mon": "2027-01-11"
   },
   {
-   "n": 6,
+   "n": 5,
    "kw": 3,
    "year": 2027,
    "mon": "2027-01-18"
   },
   {
-   "n": 7,
+   "n": 6,
    "kw": 4,
    "year": 2027,
    "mon": "2027-01-25"
   },
   {
-   "n": 8,
+   "n": 7,
    "kw": 5,
    "year": 2027,
    "mon": "2027-02-01"
   },
   {
-   "n": 9,
+   "n": 8,
    "kw": 6,
    "year": 2027,
    "mon": "2027-02-08"
   }
  ],
  "days": {
-  "2026-12-18": [
-   {
-    "s": "09:45",
-    "e": "11:15",
-    "t": "Deutsch II",
-    "r": "H 7_BSA",
-    "p": "Frau Reichert"
-   },
-   {
-    "s": "11:30",
-    "e": "12:15",
-    "t": "Deutsch II",
-    "r": "H 7_BSA",
-    "p": "Frau Reichert"
-   },
-   {
-    "s": "12:30",
-    "e": "14:00",
-    "t": "Technik wissenschaftlichen Arbeitens",
-    "r": "H 3_BSA",
-    "p": "Frau Schwandt"
-   }
-  ],
   "2026-12-21": [
    {
     "s": "08:00",
