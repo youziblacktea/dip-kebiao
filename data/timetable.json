@@ -15,8 +15,8 @@
    "Mathematik II",
    "Gute Arbeit! Gestalten mit KI: Spielräume, Verantwortung und die eigene gestalterische Handschrift"
   ],
-  "total": 81,
-  "periods": 154,
+  "total": 80,
+  "periods": 152,
   "days": 30
  },
  "weeks": [
@@ -77,13 +77,6 @@
  ],
  "days": {
   "2026-12-18": [
-   {
-    "s": "08:00",
-    "e": "09:30",
-    "t": "Deutsch II",
-    "r": "H 7_BSA",
-    "p": "Frau Reichert"
-   },
    {
     "s": "09:45",
     "e": "11:15",
