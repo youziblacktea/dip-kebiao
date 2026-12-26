@@ -4,7 +4,7 @@
   "generated": "2026-12-16",
   "source": "DIPLOMA Online Campus iCal 导出（课表最后更新 2026-12-16）",
   "range": [
-   "2026-12-21",
+   "2026-12-22",
    "2027-02-12"
   ],
   "subjects": [
@@ -15,9 +15,9 @@
    "Mathematik II",
    "Gute Arbeit! Gestalten mit KI: Spielräume, Verantwortung und die eigene gestalterische Handschrift"
   ],
-  "total": 77,
-  "periods": 147,
-  "days": 29
+  "total": 76,
+  "periods": 145,
+  "days": 28
  },
  "weeks": [
   {
@@ -70,15 +70,6 @@
   }
  ],
  "days": {
-  "2026-12-21": [
-   {
-    "s": "08:00",
-    "e": "09:30",
-    "t": "Deutsch I",
-    "r": "H 7_BSA",
-    "p": "Frau Schwandt"
-   }
-  ],
   "2026-12-22": [
    {
     "s": "08:00",
