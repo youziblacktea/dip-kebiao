@@ -4,7 +4,7 @@
   "generated": "2026-12-16",
   "source": "DIPLOMA Online Campus iCal 导出（课表最后更新 2026-12-16）",
   "range": [
-   "2026-12-23",
+   "2027-01-04",
    "2027-02-12"
   ],
   "subjects": [
@@ -15,77 +15,49 @@
    "Mathematik II",
    "Gute Arbeit! Gestalten mit KI: Spielräume, Verantwortung und die eigene gestalterische Handschrift"
   ],
-  "total": 73,
-  "periods": 139,
-  "days": 27
+  "total": 71,
+  "periods": 135,
+  "days": 26
  },
  "weeks": [
   {
    "n": 1,
-   "kw": 52,
-   "year": 2026,
-   "mon": "2026-12-21"
-  },
-  {
-   "n": 2,
-   "kw": 53,
-   "year": 2026,
-   "mon": "2026-12-28"
-  },
-  {
-   "n": 3,
    "kw": 1,
    "year": 2027,
    "mon": "2027-01-04"
   },
   {
-   "n": 4,
+   "n": 2,
    "kw": 2,
    "year": 2027,
    "mon": "2027-01-11"
   },
   {
-   "n": 5,
+   "n": 3,
    "kw": 3,
    "year": 2027,
    "mon": "2027-01-18"
   },
   {
-   "n": 6,
+   "n": 4,
    "kw": 4,
    "year": 2027,
    "mon": "2027-01-25"
   },
   {
-   "n": 7,
+   "n": 5,
    "kw": 5,
    "year": 2027,
    "mon": "2027-02-01"
   },
   {
-   "n": 8,
+   "n": 6,
    "kw": 6,
    "year": 2027,
    "mon": "2027-02-08"
   }
  ],
  "days": {
-  "2026-12-23": [
-   {
-    "s": "08:00",
-    "e": "09:30",
-    "t": "Deutsch I",
-    "r": "H 7_BSA",
-    "p": "Frau Schwandt"
-   },
-   {
-    "s": "09:45",
-    "e": "11:15",
-    "t": "Deutsch I",
-    "r": "H 7_BSA",
-    "p": "Frau Schwandt"
-   }
-  ],
   "2027-01-04": [
    {
     "s": "08:00",
